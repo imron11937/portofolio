@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Imron | UI/UX & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="logo">Portofolio<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang</a>
+            <a href="#services">Keahlian</a>
+            <a href="#portfolio">Portofolio</a>
+            <a href="#contact" class="btn-primary">Hubungi Saya</a>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3 class="fade-in">Halo, Saya M Imron Hidayatullah</h3>
+            <h1 class="slide-up">Saya Pelajar<br><span>SMK 1 BONDOWOSO</span></h1>
+            <p class="fade-in-delay">Menciptakan pengalaman digital yang luar biasa dengan desain yang elegan dan kode
+                yang efisien.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">Lihat Karya</a>
+                <a href="#contact" class="btn-secondary">Unduh CV</a>
+            </div>
+        </div>
+        <div class="hero-image float-animation">
+            <div class="image-wrapper">
+                <!-- Gunakan placeholder atau ganti dengan foto profil Anda -->
+                <img src="img/imron.jpeg"
+                    alt="Hero Image">
+            </div>
+            <div class="glow-effect"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>Tentang <span>Saya</span></h2>
+        </div>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Saya adalah seorang profesional yang berdedikasi dengan ketertarikan mendalam pada teknologi dan
+                    desain antarmuka. Saya senang memecahkan masalah kompleks dengan solusi kreatif.</p>
+                <div class="skills">
+                    <div class="skill-tag">Web Development</div>
+                    <div class="skill-tag">UI/UX Design</div>
+                    <div class="skill-tag">Problem Solving</div>
+                    <div class="skill-tag">Team Collaboration</div>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>1+</h3>
+                    <p>Tahun Pengalaman</p>
+                </div>
+                <div class="stat-box">
+                    <h3>10+</h3>
+                    <p>Proyek Selesai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-title">
+            <h2>Layanan <span>Unggulan</span></h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Membangun situs web responsif, cepat, dan modern dari nol menggunakan teknologi terbaru.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                <h3>UI/UX Design</h3>
+                <p>Menciptakan antarmuka pengguna yang intuitif, menarik, dan berpusat pada pengguna.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>App Development</h3>
+                <p>Pengembangan aplikasi mobile yang responsif untuk berbagai platform secara mulus.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-title">
+            <h2>Proyek <span>Terbaru</span></h2>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop"
+                    alt="Project 1">
+                <div class="portfolio-overlay">
+                    <h3>Dashboard Analytics</h3>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&auto=format&fit=crop"
+                    alt="Project 2">
+                <div class="portfolio-overlay">
+                    <h3>E-Commerce Web</h3>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop"
+                    alt="Project 3">
+                <div class="portfolio-overlay">
+                    <h3>Marketing Platform</h3>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-card">
+            <h2>Hubungi Saya</h2>
+            <p>Tertarik untuk bekerja sama? Mari diskusikan ide Anda dan jadikan kenyataan.</p>
+            <form action="#" class="contact-form">
+                <input type="text" placeholder="Nama Anda" required>
+                <input type="email" placeholder="Email Anda" required>
+                <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                <button type="submit" class="btn-primary">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Porto<span>.</span></div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Portofolio. Dibuat dengan cinta dan kode.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
